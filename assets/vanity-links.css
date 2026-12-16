@@ -1,0 +1,6 @@
+.lw-routes{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;font-size:15px;line-height:1.5;margin:22px 0 30px;color:#574331}
+.lw-routes a{text-underline-offset:4px;text-decoration:underline;color:inherit}.lw-routes a:hover{color:#271809}
+.lw-routes strong{font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.grid a span.lw-spec,.buyer-options small.lw-spec{display:block;color:#65533e;font-size:14px;margin-top:5px}
+.buyer-options a img.lw-photo{aspect-ratio:1;object-fit:contain;background:#eee9df}
+@media(max-width:600px){.lw-routes{gap:12px 18px}.lw-routes strong{width:100%}.lw-routes a{font-size:14px}}
