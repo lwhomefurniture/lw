@@ -29,3 +29,4 @@ dialog.lw-viewer::backdrop{background:#1c1712d9}
 header nav a:first-child{font:inherit}
 .detail .gallery>a.muted{display:inline-block;padding:8px 0;margin-right:16px}
 .detail article h2#specifications,.product-views{scroll-margin-top:24px}
+@media(max-width:480px){.lw-viewer form{padding-inline:0;font-size:12px}.lw-viewer form button{padding:0 10px}}
