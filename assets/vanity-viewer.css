@@ -1,0 +1,28 @@
+.detail{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}
+.gallery{position:sticky;top:12px;min-width:0}
+.gallery .stage,.details button{width:100%;border:0;background:transparent;padding:0;cursor:zoom-in;position:relative}
+.gallery .stage{display:block}
+.stage span{position:absolute;bottom:12px;right:12px;background:#fffef9eb;padding:8px 12px;border-radius:3px;color:#352c24;font-size:13px}
+.gallery .strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.gallery .strip button{width:100%;border-radius:4px}
+.strip button[aria-pressed=true]{box-shadow:0 0 0 1px #382b1c}
+article h1{font-size:clamp(29px,2.7vw,43px)}
+article dl{font-size:15px;margin:12px 0}
+article dl div{display:grid;grid-template-columns:34% 1fr;gap:14px;border-top:1px solid #dad4c9;padding:11px 0}
+dt{color:#695846}dd{margin:0}
+.details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.details img{aspect-ratio:1;object-fit:contain;background:#eeeae2}
+.details:has(button:only-child){grid-template-columns:minmax(0,760px);justify-content:center}
+.details button:only-child img{aspect-ratio:auto}
+.details button:focus-visible,.gallery button:focus-visible{outline:3px solid #785531}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;color:white;background:#171612;padding:0}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog section{overflow:auto;display:grid}
+dialog img{height:100%;min-height:0;object-fit:contain;align-self:center}
+dialog img.full{width:max(150vw,1100px);height:auto;max-width:none;align-self:start}
+dialog div{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 6px max(16px,env(safe-area-inset-bottom))}
+dialog button{padding:10px 12px;color:white;background:#38362e;border:0;border-radius:4px;font-size:15px;min-height:44px;cursor:pointer}
+.position{font-size:14px;white-space:nowrap}
+@media(max-width:760px){.gallery{position:static}.details{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gallery .strip{grid-template-columns:repeat(6,minmax(0,1fr))}article dl{font-size:14px}}
+header nav a:first-child{font:14px Arial}
+@media(max-width:760px){.gallery .strip{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.gallery .strip button{padding:2px}}
